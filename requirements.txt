@@ -1,0 +1,13 @@
+{
+"name": "whatsapp-bot",
+"version": "1.0.0",
+"type": "module",
+"main": "wp.mjs",
+"scripts": {
+"start": "node wp.mjs"
+},
+"dependencies": {
+"@whiskeysockets/baileys": "7.0.0-rc13",
+"pino": "^9.0.0"
+}
+}
