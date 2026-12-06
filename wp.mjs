@@ -6,7 +6,7 @@ import makeWASocket, {
 
 import P from "pino";
 
-const PHONE_NUMBER = "919341835449"; // apna number
+const PHONE_NUMBER = "919310791032"; // apna number
 
 // 🔥 SETTINGS
 let ADMIN = null;
